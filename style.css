@@ -1,45 +1,45 @@
 /* ============================================================
-   GLOBAL STYLES & RESET
+   1. GLOBAL RESET & BASE STYLES
    ============================================================ */
 
-/* The '*' selector targets all elements on the page.
-   'box-sizing: border-box' ensures padding and borders don't accidentally
-   make elements wider than intended, preventing horizontal scrollbars. */
+/* The '*' selector selects EVERY element on the page.
+   'box-sizing: border-box' ensures padding and borders stay inside the
+   defined width/height, preventing awkward horizontal scrolling on phones. */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Page body styling */
+/* Base body styles */
 body {
-  /* Modern system font stack that looks crisp and native on macOS, iOS, Windows, and Android */
+  /* Modern system font stack: clean, fast, and renders crisply on all devices */
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  
-  /* Color theme:
-     - Background: Soft slate gray (#f8fafc)
-     - Text: Dark charcoal slate (#1e293b) for effortless readability */
+
+  /* Color Theme:
+     - Background: Soft light slate (#f8fafc)
+     - Text color: Dark slate (#1e293b) for strong, high-contrast readability */
   background-color: #f8fafc;
   color: #1e293b;
-  
-  /* Line-height creates comfortable reading space between lines */
+
+  /* Comfortable vertical spacing between lines of text */
   line-height: 1.6;
   padding: 24px 16px;
 }
 
 /* ============================================================
-   LAYOUT CONTAINER
+   2. MAIN CONTAINER
    ============================================================ */
 
-/* Centers everything horizontally and gives a clean, readable column width */
+/* Centers our website horizontally and prevents it from stretching too wide on laptops */
 .container {
-  max-width: 680px;      /* Caps width on laptop & desktop monitors */
-  margin: 0 auto;        /* '0 auto' centers the container on the screen */
-  padding: 16px 0;
+  max-width: 680px;      /* Maximum width on larger screens */
+  margin: 0 auto;        /* '0 auto' automatically centers the box in the middle */
+  padding: 12px 0;
 }
 
 /* ============================================================
-   HEADER SECTION
+   3. HEADER SECTION
    ============================================================ */
 
 .header {
@@ -49,30 +49,30 @@ body {
   background-color: #ffffff;
   border-radius: 16px;
   border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04);
 }
 
-/* Name heading (H1) */
+/* Your Name */
 .name {
   font-size: 2.2rem;     /* Large prominent headline */
   font-weight: 700;
   color: #0f172a;        /* Deep midnight slate */
   letter-spacing: -0.5px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 /* Tagline / Subtitle */
 .tagline {
-  font-size: 1.05rem;
-  color: #4f46e5;        /* Primary accent: Modern Indigo */
+  font-size: 1.1rem;
+  color: #2563eb;        /* Primary accent: Royal Blue */
   font-weight: 600;
 }
 
 /* ============================================================
-   SECTIONS & CARDS
+   4. CONTENT CARDS & TYPOGRAPHY
    ============================================================ */
 
-/* Every section is wrapped in an elevated white card */
+/* Each section is enclosed in a clean white card */
 .section {
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
@@ -82,13 +82,13 @@ body {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
 }
 
-/* Section titles (H2) */
+/* Section headings (About Me, Skills, Projects, Contact) */
 .section-title {
   font-size: 1.25rem;
   font-weight: 700;
   color: #0f172a;
   margin-bottom: 14px;
-  border-bottom: 2px solid #e0e7ff; /* Subtle indigo accent line */
+  border-bottom: 2px solid #dbeafe; /* Soft blue underline */
   padding-bottom: 6px;
   display: inline-block;
 }
@@ -99,10 +99,11 @@ body {
 }
 
 /* ============================================================
-   SKILLS SECTION (Interactive Badges)
+   5. SKILLS SECTION (Interactive Badges)
    ============================================================ */
 
-/* Flexbox arranges skills side-by-side; flex-wrap lets them flow naturally on small screens */
+/* 'display: flex' lines up the skills side-by-side,
+   and 'flex-wrap: wrap' drops them to the next line when space runs out */
 .skills-list {
   list-style: none;      /* Removes default bullet points */
   display: flex;
@@ -110,31 +111,33 @@ body {
   gap: 10px;             /* Spacing between skill chips */
 }
 
+/* Individual skill tag badge */
 .skill-tag {
-  background-color: #eef2ff; /* Soft indigo tint */
-  color: #4338ca;            /* High contrast dark indigo text */
-  padding: 8px 14px;
-  border-radius: 9999px;     /* Pill shape */
-  font-size: 0.9rem;
+  background-color: #eff6ff; /* Soft sky blue */
+  color: #1d4ed8;            /* Bold royal blue text */
+  padding: 8px 16px;
+  border-radius: 9999px;     /* Pill / capsule shape */
+  font-size: 0.95rem;
   font-weight: 600;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #bfdbfe;
 }
 
 /* ============================================================
-   PROJECTS SECTION
+   6. PROJECTS SECTION
    ============================================================ */
 
 .project-card {
   background-color: #f8fafc;
   border: 1px solid #e2e8f0;
-  border-left: 4px solid #4f46e5; /* Distinct indigo left bar */
+  border-left: 4px solid #2563eb; /* Blue accent stripe on the left */
   border-radius: 8px;
   padding: 16px;
   margin-bottom: 12px;
 }
 
+/* Removes bottom margin from the final card so spacing stays even */
 .project-card:last-child {
-  margin-bottom: 0;      /* Removes extra bottom margin on the final card */
+  margin-bottom: 0;
 }
 
 .project-title {
@@ -150,7 +153,7 @@ body {
 }
 
 /* ============================================================
-   CONTACT SECTION & BUTTONS
+   7. CONTACT SECTION & BUTTONS
    ============================================================ */
 
 .contact-text {
@@ -158,89 +161,85 @@ body {
   margin-bottom: 16px;
 }
 
-.contact-buttons {
+.contact-links {
   display: flex;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
-/* Shared button base styling */
-.contact-button {
+/* Base button styling */
+.contact-btn {
   display: inline-block;
-  text-decoration: none;     /* Removes blue hyperlink underline */
-  padding: 12px 22px;
+  text-decoration: none;     /* Removes standard hyperlink underline */
+  padding: 11px 20px;
   border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
   text-align: center;
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
   transition: all 0.2s ease; /* Smooth hover transition */
 }
 
-/* Primary Button (Email) */
-.primary-btn {
-  background-color: #4f46e5;
-  color: #ffffff;
-}
-
-.primary-btn:hover {
-  background-color: #4338ca;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.3);
-}
-
-/* Secondary Button (GitHub) */
-.secondary-btn {
-  background-color: #ffffff;
-  color: #334155;
-  border: 1px solid #cbd5e1;
-}
-
-.secondary-btn:hover {
+.contact-btn:hover {
   background-color: #f1f5f9;
   border-color: #94a3b8;
-  color: #0f172a;
   transform: translateY(-1px);
+}
+
+/* Primary highlighted button for Email */
+.email-btn {
+  background-color: #2563eb; /* Royal blue */
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.email-btn:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3);
 }
 
 /* ============================================================
-   FOOTER
+   8. FOOTER
    ============================================================ */
 
 .footer {
   text-align: center;
   font-size: 0.85rem;
   color: #94a3b8;
-  padding: 16px 0;
+  padding: 20px 0 10px 0;
 }
 
 /* ============================================================
-   MOBILE RESPONSIVENESS (Media Query)
+   9. MOBILE RESPONSIVENESS (Media Query)
    ============================================================ */
 
-/* When viewed on a smartphone screen (width 480px or less) */
+/* Applied automatically when viewed on screens 480px wide or smaller (smartphones) */
 @media (max-width: 480px) {
   body {
-    padding: 16px 12px;  /* Reduce screen margin on mobile */
+    padding: 16px 12px;  /* Slightly smaller outer margins on phones */
   }
 
   .header {
-    padding: 24px 14px;
+    padding: 26px 14px;
   }
 
   .name {
-    font-size: 1.8rem;   /* Scale down name heading so it doesn't wrap awkwardly */
+    font-size: 1.8rem;   /* Scales down the title font size to prevent line-wrapping */
   }
 
   .section {
     padding: 18px 16px;
   }
 
-  /* Make buttons full width and stack vertically on phones for effortless thumb tapping */
-  .contact-buttons {
+  /* Stacks buttons vertically on phones for easy thumb tapping */
+  .contact-links {
     flex-direction: column;
   }
 
-  .contact-button {
+  .contact-btn {
     width: 100%;
   }
 }
