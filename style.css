@@ -164,7 +164,7 @@ h1 .surname { color: var(--cyan); font-size: .91em; margin-top: 8px; }
 
 .hero-footer { display: flex; flex-wrap: wrap; align-items: center; padding: 24px 0 28px; border-top: 1px solid var(--line); gap: 28px 40px; }
 .hero-stat { display: flex; align-items: center; gap: 14px; }
-.hero-stat > strong { font: 500 32px/1 var(--sans); letter-spacing: -1.2px; font-variant-numeric: tabular-nums; }
+.hero-stat > strong { font: 500 32px/1 var(--sans); letter-spacing: -1.2px; }
 .hero-stat > strong > span { color: var(--cyan); font: 18px var(--mono); margin-left: 3px; }
 .hero-stat > div { font: 11px/1.35 var(--mono); letter-spacing: .7px; color: #c8d2de; }
 .hero-stat small { display: block; margin-top: 4px; font-size: 11px; color: #8594a6; letter-spacing: .4px; }
